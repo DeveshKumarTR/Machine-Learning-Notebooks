@@ -1,0 +1,11 @@
+Using "Prophet" for predicting stock price movements
+
+"Prophet" is an algo library developed by Facebook for predicting Time Series values
+
+It works fairly well when we are predicting seasonal variations - where the variations are depending upon day of the week, weeks of the month, months of the year, holidays, seasons etc.
+
+It really is not a suitable algo for stock market price movement predictions.
+
+This notebook is just an intro to "Prophet" rather than an endorsement of the usecase!
+
+1600002850

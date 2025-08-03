@@ -1,0 +1,40 @@
+Kavitha - 11 - ICN
+Sumit - 0 - AMS
+Sebastian - 2 - AMS
+Jojy - 10- SCM
+Santosh - 10 - Cobalt search
+
+------------
+Logistic regression (linear) vs Naive Baisian theorem (Circle of classification)
+Example: Given Hike and Rating, what is the prabability that the employee will quit or stay.
+
+Homework: Findout alrounder across Batsman and bowler (logistic regression straight line or Baysian algo)
+
+
+Support Vector Machine - uses PLANE to seggregate surface area to distinguish regression stat.
+
+
+logistic regression (straight line seggregation)
+Naive Baysian (Circle of influence)
+Support Vector Machine - (Planner) used for classification and regression.
+K-Nearest
+Random forest decision
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
